@@ -1,8 +1,0 @@
-name: Hello Workflow
-on: push
-jobs:
- say-hello:
-  runs-on: ubundu-latest
-  steps:
-    - name: say hello
-      run: echo this is devops class
